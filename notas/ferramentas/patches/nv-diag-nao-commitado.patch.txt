@@ -1,0 +1,26 @@
+diff --git a/crates/victory-loader/src/lib.rs b/crates/victory-loader/src/lib.rs
+index 5366e17f..8249f863 100644
+--- a/crates/victory-loader/src/lib.rs
++++ b/crates/victory-loader/src/lib.rs
+@@ -41,6 +41,8 @@ mod tls;
+ #[cfg(windows)]
+ pub mod write_sites;
+ #[cfg(windows)]
++mod watchdog;
++#[cfg(windows)]
+ mod windows;
+ 
+ #[cfg(windows)]
+diff --git a/crates/victory-loader/src/windows.rs b/crates/victory-loader/src/windows.rs
+index a0375efd..a193317e 100644
+--- a/crates/victory-loader/src/windows.rs
++++ b/crates/victory-loader/src/windows.rs
+@@ -84,6 +84,8 @@ pub fn load(prepared: &PreparedImage, dir: &Path) -> Result<LoadedImage> {
+         // SAFETY: just mapped, and no title code has run.
+         unsafe { crate::tls::redirect(loaded.base(), &loaded.info) }?;
+     }
++    // SAFETY: just mapped, and no title code has run.
++    unsafe { crate::watchdog::disarm(loaded.base(), &prepared.original_hash) };
+     tracing::info!(
+         base = format_args!("{:#x}", loaded.base()),
+         preferred = format_args!("{:#x}", loaded.info.image_base),

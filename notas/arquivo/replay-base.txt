@@ -1,0 +1,310 @@
+﻿victory.exe : 2026-11-28T19:34:44.097703Z  INFO victory_gpu::copystat: a block of ours of 64 MB or more made:
+No linha:1 caractere:502
++ ... -base.txt'; & C:\dev\VIctory-nv-diag\target\diag\victory.exe replay C ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-28T19:3...B or more made::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   0: std::backtrace_rs::backtrace::win64::trace
+             at 
+/rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\..\..\backtrace\src\backtrace\win64.rs:85
+   1: std::backtrace_rs::backtrace::trace_unsynchronized
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\..\..\backtrace\src\backtrace\mod.rs:66
+   2: std::backtrace::Backtrace::create
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\backtrace.rs:331
+   3: std::backtrace::Backtrace::force_capture
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\backtrace.rs:312
+   4: victory_gpu::copystat::name_big
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:390
+   5: victory_gpu::copystat::big
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:361
+   6: victory_gpu::copystat::impl$0::realloc
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:446
+   7: victory_gpu::copystat::_::__rust_realloc
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:453
+   8: alloc::alloc::realloc_nonnull
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:155
+   9: alloc::alloc::Global::grow_impl_runtime
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:259
+  10: alloc::alloc::Global::grow_impl
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:362
+  11: alloc::alloc::impl$1::grow
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:474
+  12: alloc::raw_vec::RawVecInner::finish_grow<alloc::alloc::Global>
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\raw_vec\mod.rs:557
+  13: alloc::raw_vec::RawVecInner::grow_amortized
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\raw_vec\mod.rs:529
+  14: alloc::raw_vec::impl$4::reserve::do_reserve_and_handle<alloc::alloc::Global>
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\raw_vec\mod.rs:669
+  15: alloc::vec::Vec::extend_desugared
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:4049
+  16: alloc::vec::spec_extend::impl$0::spec_extend
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_extend.rs:18
+  17: alloc::vec::spec_from_iter_nested::impl$0::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter_nested.rs:41
+  18: alloc::vec::spec_from_iter::impl$0::from_iter<tuple$<u32,u32,victory_gpu::replay::wire::Slot>,core::iter::adapter
+s::GenericShunt<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::replay::wire::impl$4::get::c
+losure_env$0<tuple$<u32,
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter.rs:33
+  19: alloc::vec::impl$16::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:3941
+  20: core::iter::traits::iterator::Iterator::collect
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  21: core::result::impl$26::from_iter::closure$0
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  22: core::iter::adapters::try_process<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::repl
+ay::wire::impl$4::get::closure_env$0<tuple$<u32,u32,victory_gpu::replay::wire::Slot> > 
+>,tuple$<u32,u32,victory_gpu::replay::wire::Slot>,enum2$
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\adapters\mod.rs:163
+  23: core::result::impl$26::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  24: core::iter::traits::iterator::Iterator::map
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  25: victory_gpu::replay::wire::impl$4::get
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:85
+  26: victory_gpu::replay::wire::impl$105::get
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:171
+  27: alloc::vec::Vec::extend_desugared
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:4045
+  28: alloc::vec::spec_extend::impl$0::spec_extend
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_extend.rs:18
+  29: alloc::vec::spec_from_iter_nested::impl$0::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter_nested.rs:41
+  30: alloc::vec::spec_from_iter::impl$0::from_iter<victory_gpu::replay::wire::DescriptorHeap,core::iter::adapters::Gen
+ericShunt<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::replay::wire::impl$4::get::closure
+_env$0<victory_gpu::repl
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter.rs:33
+  31: alloc::vec::impl$16::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:3941
+  32: core::iter::traits::iterator::Iterator::collect
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  33: core::result::impl$26::from_iter::closure$0
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  34: core::iter::adapters::try_process<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::repl
+ay::wire::impl$4::get::closure_env$0<victory_gpu::replay::wire::DescriptorHeap> 
+>,victory_gpu::replay::wire::DescriptorHeap,enum2$<core::result
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\adapters\mod.rs:163
+  35: core::result::impl$26::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  36: core::iter::traits::iterator::Iterator::map
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  37: victory_gpu::replay::wire::impl$4::get<victory_gpu::replay::wire::DescriptorHeap>
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:85
+  38: victory_gpu::replay::wire::impl$140::get
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:171
+  39: victory_gpu::replay::wire::Frame::read
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:605
+  40: victory_gpu::replay::play::Player::load
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\play.rs:574
+  41: victory_gpu::replay::play::replay
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\play.rs:456
+  42: victory::replay::run
+             at C:\dev\VIctory-nv-diag\apps\victory\src\replay.rs:426
+  43: victory::main
+             at C:\dev\VIctory-nv-diag\apps\victory\src\main.rs:532
+  44: core::ops::function::FnOnce::call_once
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\ops\function.rs:250
+  45: std::sys::backtrace::__rust_begin_short_backtrace<enum2$<core::result::Result<tuple$<>,anyhow::Error> > 
+(*)(),enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\sys\backtrace.rs:166
+  46: std::rt::lang_start::closure$0<enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\rt.rs:206
+  47: std::rt::lang_start_internal::closure$0
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\rt.rs:175
+  48: std::panicking::catch_unwind::do_call
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\panicking.rs:576
+  49: std::panicking::catch_unwind
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\panicking.rs:544
+  50: std::panic::catch_unwind
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\panic.rs:359
+  51: std::rt::lang_start_internal
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\rt.rs:171
+  52: main
+  53: invoke_main
+             at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+  54: __scrt_common_main_seh
+             at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  55: BaseThreadInitThunk
+  56: RtlUserThreadStart
+ mb=72
+2026-11-28T19:34:44.504686Z  INFO victory_gpu::copystat: a block of ours of 64 MB or more made:
+   0: std::backtrace_rs::backtrace::win64::trace
+             at 
+/rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\..\..\backtrace\src\backtrace\win64.rs:85
+   1: std::backtrace_rs::backtrace::trace_unsynchronized
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\..\..\backtrace\src\backtrace\mod.rs:66
+   2: std::backtrace::Backtrace::create
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\backtrace.rs:331
+   3: std::backtrace::Backtrace::force_capture
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\backtrace.rs:312
+   4: victory_gpu::copystat::name_big
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:390
+   5: victory_gpu::copystat::big
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:361
+   6: victory_gpu::copystat::impl$0::realloc
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:446
+   7: victory_gpu::copystat::_::__rust_realloc
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\copystat.rs:453
+   8: alloc::alloc::realloc_nonnull
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:155
+   9: alloc::alloc::Global::grow_impl_runtime
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:259
+  10: alloc::alloc::Global::grow_impl
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:362
+  11: alloc::alloc::impl$1::grow
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\alloc.rs:474
+  12: alloc::raw_vec::RawVecInner::finish_grow<alloc::alloc::Global>
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\raw_vec\mod.rs:557
+  13: alloc::raw_vec::RawVecInner::grow_amortized
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\raw_vec\mod.rs:529
+  14: alloc::raw_vec::impl$4::reserve::do_reserve_and_handle<alloc::alloc::Global>
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\raw_vec\mod.rs:669
+  15: alloc::vec::Vec::extend_desugared
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:4049
+  16: alloc::vec::spec_extend::impl$0::spec_extend
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_extend.rs:18
+  17: alloc::vec::spec_from_iter_nested::impl$0::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter_nested.rs:41
+  18: alloc::vec::spec_from_iter::impl$0::from_iter<tuple$<u32,u32,victory_gpu::replay::wire::Slot>,core::iter::adapter
+s::GenericShunt<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::replay::wire::impl$4::get::c
+losure_env$0<tuple$<u32,
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter.rs:33
+  19: alloc::vec::impl$16::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:3941
+  20: core::iter::traits::iterator::Iterator::collect
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  21: core::result::impl$26::from_iter::closure$0
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  22: core::iter::adapters::try_process<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::repl
+ay::wire::impl$4::get::closure_env$0<tuple$<u32,u32,victory_gpu::replay::wire::Slot> > 
+>,tuple$<u32,u32,victory_gpu::replay::wire::Slot>,enum2$
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\adapters\mod.rs:163
+  23: core::result::impl$26::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  24: core::iter::traits::iterator::Iterator::map
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  25: victory_gpu::replay::wire::impl$4::get
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:85
+  26: victory_gpu::replay::wire::impl$105::get
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:171
+  27: alloc::vec::Vec::extend_desugared
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:4045
+  28: alloc::vec::spec_extend::impl$0::spec_extend
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_extend.rs:18
+  29: alloc::vec::spec_from_iter_nested::impl$0::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter_nested.rs:41
+  30: alloc::vec::spec_from_iter::impl$0::from_iter<victory_gpu::replay::wire::DescriptorHeap,core::iter::adapters::Gen
+ericShunt<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::replay::wire::impl$4::get::closure
+_env$0<victory_gpu::repl
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\spec_from_iter.rs:33
+  31: alloc::vec::impl$16::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\alloc\src\vec\mod.rs:3941
+  32: core::iter::traits::iterator::Iterator::collect
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  33: core::result::impl$26::from_iter::closure$0
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  34: core::iter::adapters::try_process<core::iter::adapters::map::Map<core::ops::range::Range<usize>,victory_gpu::repl
+ay::wire::impl$4::get::closure_env$0<victory_gpu::replay::wire::DescriptorHeap> 
+>,victory_gpu::replay::wire::DescriptorHeap,enum2$<core::result
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\adapters\mod.rs:163
+  35: core::result::impl$26::from_iter
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\result.rs:2159
+  36: core::iter::traits::iterator::Iterator::map
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\iter\traits\iterator.rs:2090
+  37: victory_gpu::replay::wire::impl$4::get<victory_gpu::replay::wire::DescriptorHeap>
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:85
+  38: victory_gpu::replay::wire::impl$140::get
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:171
+  39: victory_gpu::replay::wire::Frame::read
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\wire.rs:605
+  40: victory_gpu::replay::play::Player::load
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\play.rs:574
+  41: victory_gpu::replay::play::replay
+             at C:\dev\VIctory-nv-diag\crates\victory-gpu\src\replay\play.rs:456
+  42: victory::replay::run
+             at C:\dev\VIctory-nv-diag\apps\victory\src\replay.rs:426
+  43: victory::main
+             at C:\dev\VIctory-nv-diag\apps\victory\src\main.rs:532
+  44: core::ops::function::FnOnce::call_once
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\core\src\ops\function.rs:250
+  45: std::sys::backtrace::__rust_begin_short_backtrace<enum2$<core::result::Result<tuple$<>,anyhow::Error> > 
+(*)(),enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\sys\backtrace.rs:166
+  46: std::rt::lang_start::closure$0<enum2$<core::result::Result<tuple$<>,anyhow::Error> > >
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\rt.rs:206
+  47: std::rt::lang_start_internal::closure$0
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\rt.rs:175
+  48: std::panicking::catch_unwind::do_call
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\panicking.rs:576
+  49: std::panicking::catch_unwind
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\panicking.rs:544
+  50: std::panic::catch_unwind
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\panic.rs:359
+  51: std::rt::lang_start_internal
+             at /rustc/48a229ceaefd4985c50990b14116b6d856af0985/library\std\src\rt.rs:171
+  52: main
+  53: invoke_main
+             at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+  54: __scrt_common_main_seh
+             at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  55: BaseThreadInitThunk
+  56: RtlUserThreadStart
+ mb=72
+2026-11-28T19:38:40.560232Z  INFO victory_gpu::replay::play: copies of what the frame changes resources=1827 mb=1996 
+in_pc_memory_mb=812
+2026-11-28T19:38:41.026826Z  INFO victory_gpu::replay::play::merge: bases of merged copies buffers=1 mb=1
+unchanged: 36.19 ms on the card (median of 7)
+  loops, ms: 40.89 40.27 36.15 36.20 36.19 35.94 36.01
+  submissions busy 34.36 ms, copies standing for CPU writes 1.08 ms, between submissions 0.74 ms
+  by submission (lists: ms): 0 (1): 1.39, 1 (1): 0.03, 2 (1): 0.74, 3 (1): 0.00, 4 (1): 0.00, 5 (1): 0.00, 6 (9): 0.83, 7 (1): 0.04, 8 (30): 1.87, 9 (1): 0.00, 10 (1): 0.42, 11 (3): 0.79, 12 (1): 0.58, 13 (4): 0.48, 14 (4): 1.45, 15 (8): 0.55, 16 (25): 4.44, 17 (3): 0.00, 18 (19): 0.90, 19 (1): 0.01, 20 (2): 0.31, 21 (2): 0.04, 22 (2): 0.31, 23 (1): 0.01, 24 (10): 1.03, 25 (9): 2.95, 26 (19): 0.07, 27 (2): 0.17, 28 (1): 0.04, 29 (4): 0.22, 30 (23): 6.32, 31 (1): 0.00, 32 (13): 1.31, 33 (3): 0.02, 34 (2): 0.01, 35 (1): 0.01, 36 (2): 0.06, 37 (2): 0.13, 38 (1): 0.03, 39 (31): 4.58, 40 (15): 0.60, 41 (37): 1.30, 42 (1): 0.14
+  by kind of command, ms (commands):
+       12.97    2564  dispatches
+        6.59    3286  indirect mesh draws
+        4.56     318  indirect dispatches
+        3.26     697  draws
+        1.69     199  copies of buffers, PC to card
+        1.16     241  copies of textures, card to card
+        0.99     348  indirect draws
+        0.93     545  hash and compare passes (ours)
+        0.77     157  argument clamps (ours)
+        0.59    2153  barriers
+        0.27      12  copies of whole resources
+        0.13      26  copies of textures, to the PC
+        0.10      47  copies of buffers, card to PC
+        0.07      47  copies
+        0.07      44  clears
+        0.06      29  copies of buffers, card to card
+        0.03      10  copies of textures, PC to card
+  costliest pipelines, ms (commands):
+        1.51       3  unnamed (DXIL 34f9704188a1426f)
+        0.98       1  [compute 919bafe017d59512] (DXIL ba5e9715cea539ca)
+        0.93     545  victory: card compare (DXIL 1714c9f818619997)
+        0.77     157  victory: argument clamp (DXIL bc5a0c6ae2052162)
+        0.58       7  unnamed (DXIL 8593bd7889554b0d)
+        0.50      13  [mesh f0c7efd2aceb2aaa, pixel 7d85c9cab3c80721] (DXIL f0f3bb894b42c7a3 51489a3e1f2ded1e)
+        0.43     165  [mesh db875f50a166bd91] (DXIL 34b7c077b2a13956)
+        0.40      16  [mesh 5bd95fdec765c0d6, pixel 398971d1222d8f95] (DXIL eae199dcf038062c e5c1ee8ec766dce9)
+        0.38     128  [mesh db875f50a166bd91] (DXIL 34b7c077b2a13956)
+        0.35      66  [mesh df4b2c7798c14c90, pixel d9fcb8a4425fc59b] (DXIL c7ceb507d946896a 1704130e7f4bf7da)
+        0.35       1  [compute b8f3f7979d6bbc50] (DXIL e03980f04918f1c0)
+        0.32       4  [mesh 04b9be3756e8f41c, pixel 1af4a50c7fb40c97] (DXIL ba952737d6d76713 1908d775a276269d)
+        0.32       1  [vertex 7affbd5bbaa830f3, pixel 6318f669e4f17d65] (DXIL 2ae31758dfe1b045 0cb9d51af80d11ae)
+        0.31      32  [mesh a6a6702e5c2a8ba9, pixel 43fc2af1f70920f1] (DXIL 391f53f4c0bf6829 1bc9f0fbaea32e90)
+        0.30       6  [compute 21d27f785da6d2b1] (DXIL a12f014ca4fffb83)
+        0.28     140  [mesh b7a81f5b96f4ca93, pixel 43e24028d4a1faef] (DXIL 1f4628ccd2096f8c 402bb92777a320f8)
+        0.28     107  [mesh ef5409053e14aa82, pixel 94d281151ca58b4f] (DXIL 173bd0e051e80c75 c357179c143dc386)
+        0.25      20  [compute f8425d3c03df62a0] (DXIL 7e3b2798c1b923d4)
+        0.25       1  [compute bba90b2f0ff2eada] (DXIL 684a78f819ba0ae8)
+        0.24      29  [compute 4a05640ec16718ad] (DXIL 32015030db007bb9)
+  picture: differs from the presented one, PSNR 35.9 dB
+  pictures of the loops: 4 different: 35.9 dB 27fd6221, 35.9 dB 307f2b23, 35.9 dB 41ed0883, 35.9 dB 27fd6221, 35.9 dB 27fd6221, 35.9 dB 307f2b23, 35.9 dB c472a543
+  note: recorder: command list method ClearUnorderedAccessViewUint is not recorded, and was called (16 times)
+  note: recorder: lists sent to a queue other than the drawing one are not in the capture (4612 times)
+  note: recorder: waits of the drawing queue (the swap chain makes some) are not replayed (9 times)
+  note: recorder: 43 submissions, 300 lists, 32084 resources, 1077 pipelines; 3137 MB of the card's memory, 1113 MB of changes by the CPU; 85.1 s: contents of the card's memory 66.5 s, waiting for the card 0.0 s, what the CPU changed 17.8 s
+  note: 6 versions of the descriptor heaps (views replaced during the frame)
+  note: 6591 MB of the card's memory used, budget 7082 MB; 5921 MB of the PC's
+  note: loaded in 236.9 s: resources 5.3 s, pipelines 158.3 s, descriptors 0.8 s, contents 21.1 s, copies to restore from 2.2 s
+  note: 13 copies of what the CPU wrote to memory the card writes: 19420 words put; 479 left as the card wrote them in this run, where other values were to go (0 of them the values from before the card wrote)
+  note: picture C:\dev\victory-replay\capture-1\replay.png (blake3 c472a543632d01de; recorded 95809585503dcf29)
+

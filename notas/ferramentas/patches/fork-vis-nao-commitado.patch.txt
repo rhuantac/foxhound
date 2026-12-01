@@ -1,0 +1,13 @@
+diff --git a/crates/victory-gpu/src/pipeline/host.rs b/crates/victory-gpu/src/pipeline/host.rs
+index 58fa2a0f..96c3c59e 100644
+--- a/crates/victory-gpu/src/pipeline/host.rs
++++ b/crates/victory-gpu/src/pipeline/host.rs
+@@ -675,7 +675,7 @@ impl HostPipeline {
+                 slots: 0,
+                 inputs: Vec::new(),
+                 rects: false,
+-                state: String::new(),
++                state,
+             });
+         }
+ 

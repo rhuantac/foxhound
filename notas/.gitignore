@@ -1,0 +1,12 @@
+# Saídas que os scripts de notas/ferramentas gravam ao lado de si: ficam fora do repositório.
+*.log
+*.out
+*.busy
+*.csv
+*.etl
+*.etl.NGENPDB/
+*.jpg
+*.png
+*.dds
+cap-*/
+capturar.txt
