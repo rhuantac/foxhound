@@ -59,7 +59,7 @@ Cada etapa só começa quando a anterior foi medida no jogo rodando. Uma etapa s
 
 ## Base, medição e ferramentas
 
-O trabalho parte do foxhound (`C:\dev\foxhound`, `main` = upstream `readmet3xt-lab/foxhound`; fork no GitHub ainda não criado), base desde 2026-12-01, perfil Series S, numa branch própria por etapa.
+O trabalho parte do foxhound (`C:\dev\foxhound`, `main` = upstream `readmet3xt-lab/foxhound`; fork no GitHub `rhuantac/foxhound` (público, remote `origin`)), base desde 2026-12-01, perfil Series S, numa branch própria por etapa.
 
 | O quê | Como |
 | --- | --- |

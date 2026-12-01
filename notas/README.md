@@ -6,7 +6,7 @@ Uso pessoal e educacional, com a cópia do jogo do próprio usuário. Nada do jo
 ## O que é
 
 - **Projeto:** rodar o build Xbox Series **1.0.2.1** do GTA VI (`game_scarlett_master.exe`) no PC com uma camada da família VIctory (compatibilidade em Rust sobre D3D12; o código x86-64 do jogo roda nativo, a GPU é traduzida). Desde 2026-12-01 a camada é o **foxhound**.
-- **Repositório:** `C:\dev\foxhound`, clone de `readmet3xt-lab/foxhound` (GPL-3.0; upstream `main` 94c3c5f3, 2026-12-01). Fork no GitHub ainda não criado. Remotes: `upstream` (readmet3xt-lab/foxhound), `arquivo` (= o repositório local antigo `C:\dev\VIctory`, com todas as branches antigas), `nvidia` (= `rhuantac/VIctory-NVIDIA`, o fork abandonado em 2026-12-01, só para referência).
+- **Repositório:** `C:\dev\foxhound`, clone de `readmet3xt-lab/foxhound` (GPL-3.0; upstream `main` 94c3c5f3, 2026-12-01). Fork no GitHub: `rhuantac/foxhound` (público, remote `origin`, criado em 2026-12-01). Remotes: `origin` (rhuantac/foxhound), `upstream` (readmet3xt-lab/foxhound), `arquivo` (= o repositório local antigo `C:\dev\VIctory`, com todas as branches antigas), `nvidia` (= `rhuantac/VIctory-NVIDIA`, o fork abandonado em 2026-12-01, só para referência).
 - **Máquina:** RTX 3060 Ti 8 GB (ondas de 32 lanes, orçamento de VRAM ~7,1 GB), i7-8700 (6 núcleos / 12 threads), 32 GB de RAM, Windows 11. Fonte: [ESTADO](arquivo/ESTADO-2026-12-01.md) (cabeçalho) e [victory-contexto](arquivo/victory-contexto.md).
 - **Jogo:** `$env:GTA6_DUMP` (imagem `b99f876b`), fora do repositório.
 

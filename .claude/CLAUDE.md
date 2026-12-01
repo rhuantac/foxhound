@@ -9,7 +9,7 @@ Leia [notas/README.md](../notas/README.md): é o índice de tudo (estado, plano,
 ## O que é este repositório
 
 - `C:\dev\foxhound` = clone de `readmet3xt-lab/foxhound` (GPL-3.0), **a base desde 2026-12-01**. A `main` é o upstream **mais** `notas/` e `.claude/`; nada além disso é nosso. Fork no GitHub ainda não criado (não há `origin`).
-- Remotes: `upstream` (readmet3xt-lab/foxhound), `arquivo` (o repositório antigo `C:\dev\VIctory`, com as branches antigas `nv-ours`, `nv-both`, `fork-ours`...; ver [notas/codigo-arquivado.md](../notas/codigo-arquivado.md)), `nvidia` (`rhuantac/VIctory-NVIDIA`, o fork abandonado em 2026-12-01, guardado como referência).
+- Remotes: `origin` (rhuantac/foxhound), `upstream` (readmet3xt-lab/foxhound), `arquivo` (o repositório antigo `C:\dev\VIctory`, com as branches antigas `nv-ours`, `nv-both`, `fork-ours`...; ver [notas/codigo-arquivado.md](../notas/codigo-arquivado.md)), `nvidia` (`rhuantac/VIctory-NVIDIA`, o fork abandonado em 2026-12-01, guardado como referência).
 - O nosso código vai em módulos próprios e em branches próprias (um tema por branch), para que os merges do upstream continuem baratos. Não espalhe mudanças por arquivos grandes do upstream quando um módulo novo resolver.
 
 ## Regras de trabalho (preferências permanentes do usuário)
